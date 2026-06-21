@@ -1,4 +1,5 @@
 # 🚀 Pixel Plunge: Infinite Runner
+<img width="1015" height="762" alt="image" src="https://github.com/user-attachments/assets/700cf0a4-d978-461d-9f7b-c5d39768f4a6" />
 
 **Pixel Plunge** is an arcade-style, 8-bit infinite runner platformer built completely from scratch in C++. 
 
