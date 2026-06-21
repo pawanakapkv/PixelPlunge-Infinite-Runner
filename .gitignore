@@ -1,0 +1,15 @@
+# Compiled object files
+*.o
+obj/
+
+# Executables
+*.exe
+bin/
+
+# Packages and releases
+*.zip
+Release/
+
+# OS generated files
+.DS_Store
+Thumbs.db
